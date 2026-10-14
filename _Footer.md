@@ -1,7 +1,7 @@
 ---
 
 <p align="center">
-  **MISSIONLINK**
+  ** MISSIONLINK **
   
   *Your messages. Your network. Your mission.*
   
